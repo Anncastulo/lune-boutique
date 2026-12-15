@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 
 function Fabricantes() {
-  const API = "http://localhost:3001/fabricantes";
+  const API = "https://lune-boutique-backend.onrender.com/fabricantes";
 
   const [fabricantes, setFabricantes] = useState([]);
   const [nombre, setNombre] = useState("");

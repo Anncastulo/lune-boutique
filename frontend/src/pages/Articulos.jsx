@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 
 function Articulos() {
-  const API = "http://localhost:3001/articulos";
+  const API = "https://lune-boutique-backend.onrender.com/articulos";
 
   const [articulos, setArticulos] = useState([]);
   const [nombre, setNombre] = useState("");
