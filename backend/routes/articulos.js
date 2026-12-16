@@ -37,8 +37,8 @@ router.post("/", (req, res) => {
 
   const sql = `
     INSERT INTO articulos
-    (nombre, precio, idfabricante, categoria, talla)
-    VALUES (?, ?, NULL, ?, ?)
+    (nombre, precio, categoria, talla)
+    VALUES (?, ?, ?, ?)
   `;
 
   conexion.query(
